@@ -1,358 +1,358 @@
 {
-  "timestamp": "2026-12-08T19:38:37+05:30",
+  "timestamp": "2026-12-09T21:46:22+05:30",
   "source": "upstox",
   "nifty": {
-    "current_level": 25935.35,
-    "direction": "PUT",
+    "current_level": 25963.35,
+    "direction": "CALL",
     "probability": 45,
     "demand_zone": {
-      "low": 25850,
-      "high": 25950
+      "low": 25650,
+      "high": 25750
     },
     "supply_zone": {
-      "low": 25900,
-      "high": 26000
+      "low": 27450,
+      "high": 27550
     },
-    "stop_loss": 26050,
-    "target": 25950,
-    "suggested_strike": 25900,
-    "strike_type": "Slightly OTM",
-    "iv_rank": 100,
-    "iv_label": "EXPENSIVE",
-    "pcr": 0.89,
+    "stop_loss": 25600,
+    "target": 27450,
+    "suggested_strike": 25950,
+    "strike_type": "ATM",
+    "iv_rank": 10,
+    "iv_label": "CHEAP",
+    "pcr": 0.9,
     "pcr_label": "BEARISH",
-    "max_pain": 25950,
-    "nearest_expiry": "08-DEC-2026",
+    "max_pain": 26000,
+    "nearest_expiry": "15-DEC-2026",
     "time_window": "GOOD",
     "zone_strength": 63,
     "psychology_signals": [],
     "timeframe_alignment": 39,
-    "oi_analysis": "Max CALL OI at 25,950 (resistance). Max PUT OI at 25,900 (support). PCR 0.89 \u2014 neutral, watch price action. Max Pain: 25,950",
+    "oi_analysis": "Max CALL OI at 27,500 (resistance). Max PUT OI at 26,000 (support). PCR 0.9 \u2014 neutral, watch price action. Max Pain: 26,000",
     "change": 0.0,
     "change_pct": 0.0,
     "oi_data": [
       {
-        "strike": 24400,
-        "calls_oi": 13715,
-        "puts_oi": 1313780
-      },
-      {
         "strike": 24450,
-        "calls_oi": 2340,
-        "puts_oi": 1147835
+        "calls_oi": 780,
+        "puts_oi": 475800
       },
       {
         "strike": 24500,
-        "calls_oi": 72800,
-        "puts_oi": 9137050
+        "calls_oi": 178100,
+        "puts_oi": 5006235
       },
       {
         "strike": 24550,
-        "calls_oi": 16705,
-        "puts_oi": 934765
+        "calls_oi": 325,
+        "puts_oi": 389350
       },
       {
         "strike": 24600,
-        "calls_oi": 67925,
-        "puts_oi": 1981590
+        "calls_oi": 21515,
+        "puts_oi": 1892670
       },
       {
         "strike": 24650,
-        "calls_oi": 16705,
-        "puts_oi": 695825
+        "calls_oi": 1040,
+        "puts_oi": 306345
       },
       {
         "strike": 24700,
-        "calls_oi": 24440,
-        "puts_oi": 2035605
+        "calls_oi": 80275,
+        "puts_oi": 2292290
       },
       {
         "strike": 24750,
-        "calls_oi": 3445,
-        "puts_oi": 1184170
+        "calls_oi": 520,
+        "puts_oi": 939055
       },
       {
         "strike": 24800,
-        "calls_oi": 65910,
-        "puts_oi": 3000920
+        "calls_oi": 49530,
+        "puts_oi": 3181685
       },
       {
         "strike": 24850,
-        "calls_oi": 5200,
-        "puts_oi": 1186705
+        "calls_oi": 520,
+        "puts_oi": 1172275
       },
       {
         "strike": 24900,
-        "calls_oi": 45305,
-        "puts_oi": 6127875
+        "calls_oi": 53235,
+        "puts_oi": 2227485
       },
       {
         "strike": 24950,
-        "calls_oi": 20475,
-        "puts_oi": 2982915
+        "calls_oi": 1040,
+        "puts_oi": 498290
       },
       {
         "strike": 25000,
-        "calls_oi": 161265,
-        "puts_oi": 9851140
+        "calls_oi": 397215,
+        "puts_oi": 6559930
       },
       {
         "strike": 25050,
-        "calls_oi": 16120,
-        "puts_oi": 2233985
+        "calls_oi": 3510,
+        "puts_oi": 616330
       },
       {
         "strike": 25100,
-        "calls_oi": 54535,
-        "puts_oi": 4183075
+        "calls_oi": 147095,
+        "puts_oi": 2338830
       },
       {
         "strike": 25150,
-        "calls_oi": 35880,
-        "puts_oi": 3402360
+        "calls_oi": 34970,
+        "puts_oi": 1149655
       },
       {
         "strike": 25200,
-        "calls_oi": 99060,
-        "puts_oi": 6292195
+        "calls_oi": 77415,
+        "puts_oi": 4264130
       },
       {
         "strike": 25250,
-        "calls_oi": 35425,
-        "puts_oi": 3058250
+        "calls_oi": 10465,
+        "puts_oi": 1392235
       },
       {
         "strike": 25300,
-        "calls_oi": 117000,
-        "puts_oi": 8667815
+        "calls_oi": 145860,
+        "puts_oi": 4082000
       },
       {
         "strike": 25350,
-        "calls_oi": 47515,
-        "puts_oi": 2430285
+        "calls_oi": 27040,
+        "puts_oi": 967395
       },
       {
         "strike": 25400,
-        "calls_oi": 123760,
-        "puts_oi": 6209970
+        "calls_oi": 115895,
+        "puts_oi": 3332160
       },
       {
         "strike": 25450,
-        "calls_oi": 87945,
-        "puts_oi": 3646240
+        "calls_oi": 33995,
+        "puts_oi": 1030185
       },
       {
         "strike": 25500,
-        "calls_oi": 506870,
-        "puts_oi": 8552570
+        "calls_oi": 919230,
+        "puts_oi": 6462560
       },
       {
         "strike": 25550,
-        "calls_oi": 221325,
-        "puts_oi": 3424655
+        "calls_oi": 115180,
+        "puts_oi": 1556685
       },
       {
         "strike": 25600,
-        "calls_oi": 685165,
-        "puts_oi": 8369985
+        "calls_oi": 435435,
+        "puts_oi": 3454685
       },
       {
         "strike": 25650,
-        "calls_oi": 617565,
-        "puts_oi": 4643145
+        "calls_oi": 135720,
+        "puts_oi": 2104050
       },
       {
         "strike": 25700,
-        "calls_oi": 1067690,
-        "puts_oi": 8833695
+        "calls_oi": 970580,
+        "puts_oi": 6770270
       },
       {
         "strike": 25750,
-        "calls_oi": 1665235,
-        "puts_oi": 6611735
+        "calls_oi": 444860,
+        "puts_oi": 1458340
       },
       {
         "strike": 25800,
-        "calls_oi": 2951260,
-        "puts_oi": 12167610
+        "calls_oi": 2171780,
+        "puts_oi": 5114785
       },
       {
         "strike": 25850,
-        "calls_oi": 2028195,
-        "puts_oi": 8869575
+        "calls_oi": 672945,
+        "puts_oi": 1710020
       },
       {
         "strike": 25900,
-        "calls_oi": 9598940,
-        "puts_oi": 44868200
+        "calls_oi": 3348930,
+        "puts_oi": 4637555
       },
       {
         "strike": 25950,
-        "calls_oi": 47457865,
-        "puts_oi": 16809455
+        "calls_oi": 2146690,
+        "puts_oi": 2410720
       },
       {
         "strike": 26000,
-        "calls_oi": 31679700,
-        "puts_oi": 7024615
+        "calls_oi": 8369010,
+        "puts_oi": 6947590
       },
       {
         "strike": 26050,
-        "calls_oi": 15984930,
-        "puts_oi": 3563300
+        "calls_oi": 2026115,
+        "puts_oi": 751985
       },
       {
         "strike": 26100,
-        "calls_oi": 16251950,
-        "puts_oi": 3109990
+        "calls_oi": 5218135,
+        "puts_oi": 2123420
       },
       {
         "strike": 26150,
-        "calls_oi": 9614475,
-        "puts_oi": 1410110
+        "calls_oi": 1585935,
+        "puts_oi": 452595
       },
       {
         "strike": 26200,
-        "calls_oi": 10956140,
-        "puts_oi": 938405
+        "calls_oi": 5461820,
+        "puts_oi": 1294865
       },
       {
         "strike": 26250,
-        "calls_oi": 6079255,
-        "puts_oi": 239850
+        "calls_oi": 1556100,
+        "puts_oi": 124410
       },
       {
         "strike": 26300,
-        "calls_oi": 7714785,
-        "puts_oi": 293800
+        "calls_oi": 5023005,
+        "puts_oi": 605410
       },
       {
         "strike": 26350,
-        "calls_oi": 5623995,
-        "puts_oi": 53690
+        "calls_oi": 1607255,
+        "puts_oi": 104390
       },
       {
         "strike": 26400,
-        "calls_oi": 7875270,
-        "puts_oi": 94120
+        "calls_oi": 4254510,
+        "puts_oi": 135135
       },
       {
         "strike": 26450,
-        "calls_oi": 3639285,
-        "puts_oi": 34970
+        "calls_oi": 1182220,
+        "puts_oi": 82810
       },
       {
         "strike": 26500,
-        "calls_oi": 11287185,
-        "puts_oi": 154505
+        "calls_oi": 7925775,
+        "puts_oi": 1335945
       },
       {
         "strike": 26550,
-        "calls_oi": 2852590,
-        "puts_oi": 21970
+        "calls_oi": 1344200,
+        "puts_oi": 47125
       },
       {
         "strike": 26600,
-        "calls_oi": 5833620,
-        "puts_oi": 30160
+        "calls_oi": 3832270,
+        "puts_oi": 88855
       },
       {
         "strike": 26650,
-        "calls_oi": 3307915,
-        "puts_oi": 4680
+        "calls_oi": 1267305,
+        "puts_oi": 9295
       },
       {
         "strike": 26700,
-        "calls_oi": 7044245,
-        "puts_oi": 32760
+        "calls_oi": 3959605,
+        "puts_oi": 28730
       },
       {
         "strike": 26750,
-        "calls_oi": 3693365,
-        "puts_oi": 2600
+        "calls_oi": 1683435,
+        "puts_oi": 2210
       },
       {
         "strike": 26800,
-        "calls_oi": 5767515,
-        "puts_oi": 19630
+        "calls_oi": 5695170,
+        "puts_oi": 67210
       },
       {
         "strike": 26850,
-        "calls_oi": 2960880,
-        "puts_oi": 3055
+        "calls_oi": 1098695,
+        "puts_oi": 845
       },
       {
         "strike": 26900,
-        "calls_oi": 6247215,
-        "puts_oi": 5590
+        "calls_oi": 2351700,
+        "puts_oi": 19500
       },
       {
         "strike": 26950,
-        "calls_oi": 1402635,
-        "puts_oi": 3185
+        "calls_oi": 999700,
+        "puts_oi": 910
       },
       {
         "strike": 27000,
-        "calls_oi": 10163400,
-        "puts_oi": 66885
+        "calls_oi": 8817055,
+        "puts_oi": 213070
       },
       {
         "strike": 27050,
-        "calls_oi": 1184560,
-        "puts_oi": 325
+        "calls_oi": 1130415,
+        "puts_oi": 130
       },
       {
         "strike": 27100,
-        "calls_oi": 1607190,
-        "puts_oi": 3510
+        "calls_oi": 2422030,
+        "puts_oi": 975
       },
       {
         "strike": 27150,
-        "calls_oi": 880555,
-        "puts_oi": 455
+        "calls_oi": 564590,
+        "puts_oi": 65
       },
       {
         "strike": 27200,
-        "calls_oi": 1280305,
-        "puts_oi": 2470
+        "calls_oi": 3267290,
+        "puts_oi": 455
       },
       {
         "strike": 27250,
-        "calls_oi": 620685,
+        "calls_oi": 436995,
         "puts_oi": 195
       },
       {
         "strike": 27300,
-        "calls_oi": 1194310,
-        "puts_oi": 1170
+        "calls_oi": 3080155,
+        "puts_oi": 780
       },
       {
         "strike": 27350,
-        "calls_oi": 582790,
-        "puts_oi": 455
+        "calls_oi": 393185,
+        "puts_oi": 325
       },
       {
         "strike": 27400,
-        "calls_oi": 1194050,
-        "puts_oi": 325
+        "calls_oi": 2652260,
+        "puts_oi": 195
       },
       {
         "strike": 27450,
-        "calls_oi": 307580,
-        "puts_oi": 325
+        "calls_oi": 238030,
+        "puts_oi": 130
+      },
+      {
+        "strike": 27500,
+        "calls_oi": 9488310,
+        "puts_oi": 34060
       }
     ],
-    "orb_status": "FALSE_BREAKOUT",
-    "orb_message": "False breakout detected \u2014 watching for liquidity sweep",
-    "orb_high": 26006.0,
-    "orb_low": 25873.95,
+    "orb_status": "INSIDE_RANGE",
+    "orb_message": "Market range-bound \u2014 no breakout yet, avoid buying options",
+    "orb_high": 26041.85,
+    "orb_low": 25912.95,
     "signal": null,
-    "first_seen": "2026-12-08T19:38:37+05:30"
+    "first_seen": "2026-12-09T21:46:22+05:30"
   },
   "banknifty": {
-    "current_level": 64155.65,
+    "current_level": 64295.95,
     "direction": "PUT",
-    "probability": 60,
+    "probability": 45,
     "demand_zone": {
       "low": 59900,
       "high": 60100
@@ -363,7 +363,7 @@
     },
     "stop_loss": 66200,
     "target": 60100,
-    "suggested_strike": 64200,
+    "suggested_strike": 64300,
     "strike_type": "ATM",
     "iv_rank": 21,
     "iv_label": "CHEAP",
@@ -372,418 +372,404 @@
     "max_pain": 64000,
     "nearest_expiry": "29-DEC-2026",
     "time_window": "GOOD",
-    "zone_strength": 56,
+    "zone_strength": 58,
     "psychology_signals": [],
-    "timeframe_alignment": 34,
+    "timeframe_alignment": 36,
     "oi_analysis": "Max CALL OI at 66,000 (resistance). Max PUT OI at 65,000 (support). PCR 0.91 \u2014 neutral, watch price action. Max Pain: 64,000",
     "change": 0.0,
     "change_pct": 0.0,
     "oi_data": [
       {
-        "strike": 60400,
-        "calls_oi": 1140,
-        "puts_oi": 10500
-      },
-      {
         "strike": 60500,
-        "calls_oi": 17040,
-        "puts_oi": 247170
+        "calls_oi": 17070,
+        "puts_oi": 252960
       },
       {
         "strike": 60600,
         "calls_oi": 1320,
-        "puts_oi": 17310
+        "puts_oi": 14220
       },
       {
         "strike": 60700,
-        "calls_oi": 1710,
-        "puts_oi": 22860
+        "calls_oi": 1560,
+        "puts_oi": 24420
       },
       {
         "strike": 60800,
         "calls_oi": 1860,
-        "puts_oi": 26550
+        "puts_oi": 30300
       },
       {
         "strike": 60900,
         "calls_oi": 3090,
-        "puts_oi": 20910
+        "puts_oi": 18510
       },
       {
         "strike": 61000,
-        "calls_oi": 138420,
-        "puts_oi": 673320
+        "calls_oi": 138090,
+        "puts_oi": 673350
       },
       {
         "strike": 61100,
         "calls_oi": 2250,
-        "puts_oi": 24030
+        "puts_oi": 20940
       },
       {
         "strike": 61200,
         "calls_oi": 3900,
-        "puts_oi": 25380
+        "puts_oi": 24000
       },
       {
         "strike": 61300,
-        "calls_oi": 9990,
-        "puts_oi": 30540
+        "calls_oi": 9870,
+        "puts_oi": 30690
       },
       {
         "strike": 61400,
         "calls_oi": 1590,
-        "puts_oi": 20100
+        "puts_oi": 21420
       },
       {
         "strike": 61500,
-        "calls_oi": 62310,
-        "puts_oi": 374070
+        "calls_oi": 58830,
+        "puts_oi": 381510
       },
       {
         "strike": 61600,
-        "calls_oi": 2460,
-        "puts_oi": 19590
+        "calls_oi": 3840,
+        "puts_oi": 21090
       },
       {
         "strike": 61700,
         "calls_oi": 2940,
-        "puts_oi": 18750
+        "puts_oi": 20850
       },
       {
         "strike": 61800,
         "calls_oi": 5790,
-        "puts_oi": 50310
+        "puts_oi": 56370
       },
       {
         "strike": 61900,
         "calls_oi": 4230,
-        "puts_oi": 29100
+        "puts_oi": 26340
       },
       {
         "strike": 62000,
-        "calls_oi": 157500,
-        "puts_oi": 733440
+        "calls_oi": 157890,
+        "puts_oi": 728580
       },
       {
         "strike": 62100,
-        "calls_oi": 5040,
-        "puts_oi": 20400
+        "calls_oi": 4830,
+        "puts_oi": 20670
       },
       {
         "strike": 62200,
-        "calls_oi": 14820,
-        "puts_oi": 28380
+        "calls_oi": 14850,
+        "puts_oi": 32040
       },
       {
         "strike": 62300,
-        "calls_oi": 11220,
-        "puts_oi": 29520
+        "calls_oi": 11010,
+        "puts_oi": 26430
       },
       {
         "strike": 62400,
-        "calls_oi": 7770,
-        "puts_oi": 28200
+        "calls_oi": 8070,
+        "puts_oi": 25470
       },
       {
         "strike": 62500,
-        "calls_oi": 102390,
-        "puts_oi": 292800
+        "calls_oi": 102300,
+        "puts_oi": 308760
       },
       {
         "strike": 62600,
-        "calls_oi": 10320,
-        "puts_oi": 31770
+        "calls_oi": 9930,
+        "puts_oi": 28830
       },
       {
         "strike": 62700,
-        "calls_oi": 12810,
-        "puts_oi": 33600
+        "calls_oi": 12510,
+        "puts_oi": 34410
       },
       {
         "strike": 62800,
-        "calls_oi": 14730,
-        "puts_oi": 69900
+        "calls_oi": 14040,
+        "puts_oi": 69540
       },
       {
         "strike": 62900,
-        "calls_oi": 41070,
-        "puts_oi": 68370
+        "calls_oi": 41280,
+        "puts_oi": 62970
       },
       {
         "strike": 63000,
-        "calls_oi": 414690,
-        "puts_oi": 685020
+        "calls_oi": 404580,
+        "puts_oi": 690390
       },
       {
         "strike": 63100,
-        "calls_oi": 56370,
-        "puts_oi": 80730
+        "calls_oi": 55200,
+        "puts_oi": 78540
       },
       {
         "strike": 63200,
-        "calls_oi": 44160,
-        "puts_oi": 63960
+        "calls_oi": 43590,
+        "puts_oi": 61260
       },
       {
         "strike": 63300,
-        "calls_oi": 57690,
-        "puts_oi": 73290
+        "calls_oi": 56550,
+        "puts_oi": 71040
       },
       {
         "strike": 63400,
-        "calls_oi": 64740,
-        "puts_oi": 89790
+        "calls_oi": 63660,
+        "puts_oi": 94800
       },
       {
         "strike": 63500,
-        "calls_oi": 352500,
-        "puts_oi": 449250
+        "calls_oi": 335790,
+        "puts_oi": 428850
       },
       {
         "strike": 63600,
-        "calls_oi": 62820,
-        "puts_oi": 76860
+        "calls_oi": 59820,
+        "puts_oi": 71790
       },
       {
         "strike": 63700,
-        "calls_oi": 43680,
-        "puts_oi": 87000
+        "calls_oi": 41670,
+        "puts_oi": 85500
       },
       {
         "strike": 63800,
-        "calls_oi": 78030,
-        "puts_oi": 102330
+        "calls_oi": 74820,
+        "puts_oi": 105480
       },
       {
         "strike": 63900,
-        "calls_oi": 79200,
-        "puts_oi": 96360
+        "calls_oi": 72810,
+        "puts_oi": 95820
       },
       {
         "strike": 64000,
-        "calls_oi": 753840,
-        "puts_oi": 782430
+        "calls_oi": 713940,
+        "puts_oi": 767280
       },
       {
         "strike": 64100,
-        "calls_oi": 91320,
-        "puts_oi": 88170
+        "calls_oi": 86460,
+        "puts_oi": 97110
       },
       {
         "strike": 64200,
-        "calls_oi": 161220,
-        "puts_oi": 152820
+        "calls_oi": 168150,
+        "puts_oi": 145260
       },
       {
         "strike": 64300,
-        "calls_oi": 122100,
-        "puts_oi": 88980
+        "calls_oi": 128940,
+        "puts_oi": 87210
       },
       {
         "strike": 64400,
-        "calls_oi": 144630,
-        "puts_oi": 85890
+        "calls_oi": 153870,
+        "puts_oi": 100770
       },
       {
         "strike": 64500,
-        "calls_oi": 552360,
-        "puts_oi": 304080
+        "calls_oi": 514560,
+        "puts_oi": 307770
       },
       {
         "strike": 64600,
-        "calls_oi": 209430,
-        "puts_oi": 128340
+        "calls_oi": 202650,
+        "puts_oi": 124050
       },
       {
         "strike": 64700,
-        "calls_oi": 129960,
-        "puts_oi": 50550
+        "calls_oi": 141660,
+        "puts_oi": 67800
       },
       {
         "strike": 64800,
-        "calls_oi": 101220,
-        "puts_oi": 80010
+        "calls_oi": 112380,
+        "puts_oi": 109350
       },
       {
         "strike": 64900,
-        "calls_oi": 90150,
-        "puts_oi": 27120
+        "calls_oi": 89190,
+        "puts_oi": 29100
       },
       {
         "strike": 65000,
-        "calls_oi": 1312170,
-        "puts_oi": 910590
+        "calls_oi": 1247430,
+        "puts_oi": 888450
       },
       {
         "strike": 65100,
-        "calls_oi": 50340,
-        "puts_oi": 10320
+        "calls_oi": 51240,
+        "puts_oi": 12720
       },
       {
         "strike": 65200,
-        "calls_oi": 52710,
-        "puts_oi": 7920
+        "calls_oi": 59940,
+        "puts_oi": 8670
       },
       {
         "strike": 65300,
-        "calls_oi": 53160,
-        "puts_oi": 24060
+        "calls_oi": 78030,
+        "puts_oi": 24390
       },
       {
         "strike": 65400,
-        "calls_oi": 32280,
-        "puts_oi": 3750
+        "calls_oi": 31620,
+        "puts_oi": 3570
       },
       {
         "strike": 65500,
-        "calls_oi": 200190,
-        "puts_oi": 44010
+        "calls_oi": 215430,
+        "puts_oi": 48240
       },
       {
         "strike": 65600,
-        "calls_oi": 31560,
-        "puts_oi": 4350
+        "calls_oi": 26970,
+        "puts_oi": 4050
       },
       {
         "strike": 65700,
-        "calls_oi": 27720,
-        "puts_oi": 2340
+        "calls_oi": 41910,
+        "puts_oi": 2130
       },
       {
         "strike": 65800,
-        "calls_oi": 47400,
-        "puts_oi": 2430
+        "calls_oi": 49050,
+        "puts_oi": 2460
       },
       {
         "strike": 65900,
         "calls_oi": 50250,
-        "puts_oi": 2100
+        "puts_oi": 2070
       },
       {
         "strike": 66000,
-        "calls_oi": 1771470,
-        "puts_oi": 835860
+        "calls_oi": 1771290,
+        "puts_oi": 832830
       },
       {
         "strike": 66100,
-        "calls_oi": 69870,
+        "calls_oi": 68580,
         "puts_oi": 1590
       },
       {
         "strike": 66200,
-        "calls_oi": 50910,
-        "puts_oi": 1110
+        "calls_oi": 54060,
+        "puts_oi": 1140
       },
       {
         "strike": 66300,
-        "calls_oi": 34260,
+        "calls_oi": 41970,
         "puts_oi": 1530
       },
       {
         "strike": 66400,
-        "calls_oi": 47760,
+        "calls_oi": 49860,
         "puts_oi": 1080
       },
       {
         "strike": 66500,
-        "calls_oi": 284730,
-        "puts_oi": 6750
+        "calls_oi": 364740,
+        "puts_oi": 7560
       },
       {
         "strike": 66600,
-        "calls_oi": 41310,
+        "calls_oi": 48030,
         "puts_oi": 570
       },
       {
         "strike": 66700,
-        "calls_oi": 31560,
+        "calls_oi": 34980,
         "puts_oi": 570
       },
       {
         "strike": 66800,
-        "calls_oi": 28530,
+        "calls_oi": 27750,
         "puts_oi": 450
       },
       {
         "strike": 66900,
-        "calls_oi": 26700,
+        "calls_oi": 27810,
         "puts_oi": 450
       },
       {
         "strike": 67000,
-        "calls_oi": 676830,
-        "puts_oi": 80910
+        "calls_oi": 650760,
+        "puts_oi": 84960
       },
       {
         "strike": 67100,
-        "calls_oi": 23940,
+        "calls_oi": 34290,
         "puts_oi": 150
       },
       {
         "strike": 67200,
-        "calls_oi": 29280,
+        "calls_oi": 27540,
         "puts_oi": 150
       },
       {
         "strike": 67300,
-        "calls_oi": 30840,
+        "calls_oi": 25950,
         "puts_oi": 0
       },
       {
         "strike": 67400,
-        "calls_oi": 23100,
+        "calls_oi": 34680,
         "puts_oi": 150
       },
       {
         "strike": 67500,
-        "calls_oi": 187860,
-        "puts_oi": 390
+        "calls_oi": 206670,
+        "puts_oi": 360
       },
       {
         "strike": 67600,
-        "calls_oi": 46950,
+        "calls_oi": 52470,
         "puts_oi": 0
       },
       {
         "strike": 67700,
-        "calls_oi": 32400,
+        "calls_oi": 33180,
         "puts_oi": 0
       },
       {
         "strike": 67800,
-        "calls_oi": 35940,
+        "calls_oi": 34980,
         "puts_oi": 0
       },
       {
         "strike": 67900,
-        "calls_oi": 17580,
+        "calls_oi": 19380,
         "puts_oi": 30
       },
       {
         "strike": 68000,
-        "calls_oi": 703020,
-        "puts_oi": 48960
+        "calls_oi": 661680,
+        "puts_oi": 48900
+      },
+      {
+        "strike": 68100,
+        "calls_oi": 42300,
+        "puts_oi": 180
       }
     ],
-    "orb_status": "LIQUIDITY_SWEEP",
-    "orb_message": "Liquidity Sweep \u2014 Strong Signal",
-    "orb_high": 64668.9,
-    "orb_low": 64239.45,
-    "signal": {
-      "option_name": "BANKNIFTY 64200 PE",
-      "action": "BUY PUT",
-      "expiry": "29-DEC-2026",
-      "lot_size": 30,
-      "premium": 859.2,
-      "entry_low": 816.2,
-      "entry_high": 902.2,
-      "sl": 601.4,
-      "target": 1374.7,
-      "risk_per_lot": 7734,
-      "reward_per_lot": 15465,
-      "rr_ratio": "1:2",
-      "signal_type": "Liquidity Sweep \u2014 Strong Signal"
-    },
-    "first_seen": "2026-12-08T19:38:37+05:30"
+    "orb_status": "FALSE_BREAKOUT",
+    "orb_message": "False breakout detected \u2014 watching for liquidity sweep",
+    "orb_high": 64570.75,
+    "orb_low": 64167.1,
+    "signal": null,
+    "first_seen": "2026-12-09T21:46:22+05:30"
   }
 }
