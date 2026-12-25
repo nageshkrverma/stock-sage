@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T22:44:36+05:30",
+  "timestamp": "2026-12-25T15:37:11+05:30",
   "source": "upstox",
   "nifty": {
     "current_level": 25280.4,
@@ -332,12 +332,12 @@
         "puts_oi": 4875
       }
     ],
-    "orb_status": "INSIDE_RANGE",
-    "orb_message": "Market range-bound \u2014 no breakout yet, avoid buying options",
-    "orb_high": 25496.25,
-    "orb_low": 25356.25,
+    "orb_status": "FORMING",
+    "orb_message": "Opening range forming \u2014 wait till 10:15 AM",
+    "orb_high": null,
+    "orb_low": null,
     "signal": null,
-    "first_seen": "2026-12-24T15:30:33+05:30"
+    "first_seen": "2026-12-25T15:37:11+05:30"
   },
   "banknifty": {
     "current_level": 62977.1,
@@ -750,11 +750,11 @@
         "puts_oi": 480
       }
     ],
-    "orb_status": "FALSE_BREAKOUT",
-    "orb_message": "False breakout detected \u2014 watching for liquidity sweep",
-    "orb_high": 63107.05,
-    "orb_low": 62666.0,
+    "orb_status": "FORMING",
+    "orb_message": "Opening range forming \u2014 wait till 10:15 AM",
+    "orb_high": null,
+    "orb_low": null,
     "signal": null,
-    "first_seen": "2026-12-24T15:30:33+05:30"
+    "first_seen": "2026-12-25T15:37:11+05:30"
   }
 }
